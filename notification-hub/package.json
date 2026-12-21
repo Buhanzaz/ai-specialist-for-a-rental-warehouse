@@ -1,0 +1,24 @@
+{
+  "name": "notification-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ПК-мост уведомлений аренды и чатов для Android (контракт notifications-v1)",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "main": "src/server.js",
+  "exports": {
+    ".": "./src/server.js",
+    "./config": "./src/config.js"
+  },
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --experimental-test-isolation=none --test --test-reporter=spec test/config.test.js test/store.test.js test/http.test.js test/queue-poller.test.js test/ws.test.js test/task-approval.test.js",
+    "serve": "node --disable-warning=ExperimentalWarning src/cli.js serve",
+    "init": "node --disable-warning=ExperimentalWarning src/cli.js init",
+    "connection": "node --disable-warning=ExperimentalWarning src/cli.js connection"
+  },
+  "dependencies": {
+    "ws": "8.23.4"
+  }
+}
