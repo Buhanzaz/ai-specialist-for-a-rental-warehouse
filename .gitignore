@@ -1,2 +1,17 @@
 # Локальные журналы наблюдения и рабочего цикла могут содержать персональные данные.
 .runtime/
+
+# Зависимости и кеш локального модуля первого агента.
+chat-intake/node_modules/
+chat-intake/.npm-cache/
+chat-intake/*.log
+
+# ПК-мост уведомлений: зависимости и локальные секреты/журнал лежат вне git.
+notification-hub/node_modules/
+notification-hub/.npm-cache/
+
+# Android-проект: локальная конфигурация SDK и результаты сборки.
+android-app/.gradle/
+android-app/local.properties
+android-app/**/build/
+android-app/.kotlin/
