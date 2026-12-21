@@ -1,0 +1,36 @@
+{
+  "name": "dsh-task-dispatch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH host plugin: approved chat-intake tasks are dispatched to a separate low-effort subagent",
+  "main": "./src/plugin.js",
+  "exports": {
+    ".": "./src/plugin.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --test --test-reporter=spec",
+    "cli": "node --disable-warning=ExperimentalWarning src/cli.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "subagent",
+    "task-dispatch"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

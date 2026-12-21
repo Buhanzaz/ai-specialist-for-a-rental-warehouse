@@ -1,0 +1,14 @@
+# Host-only bundle: watches the queue used by the working (test) Bitrix portal.
+# Редактируйте dbPath/workspaceRoot при переносе workspace.
+- insert:
+    - id: task-dispatch
+      name: dsh-task-dispatch
+      config:
+        workspaceRoot: "C:/Users/User/Desktop/ai-specialist-for-a-rental-warehouse"
+        dbPath: "C:/Users/User/Desktop/ai-specialist-for-a-rental-warehouse/.runtime/queue-test/tasks.sqlite3"
+        pollIntervalMs: 1000
+        maxConcurrent: 1
+        subagentProvider: spawn
+        provider: opencode-go
+        model: deepseek-v4.1-flash
+        reasoningEffort: low
