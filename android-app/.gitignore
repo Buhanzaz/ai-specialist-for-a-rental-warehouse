@@ -1,0 +1,11 @@
+# Gradle / IDE / build artefacts (not for commit)
+.gradle/
+.gradle-home/
+.kotlin/
+.idea/
+*.iml
+local.properties
+build/
+app/build/
+captures/
+
