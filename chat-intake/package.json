@@ -1,0 +1,19 @@
+{
+  "name": "chat-intake",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Первый агент: чтение личных чатов Битрикс24 через Playwright DOM и постановка заданий в SQLite",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --test --test-reporter=spec",
+    "cli": "node --disable-warning=ExperimentalWarning src/cli.js",
+    "notify": "node --disable-warning=ExperimentalWarning src/cli.js notify",
+    "watch": "node --disable-warning=ExperimentalWarning scripts/watch.js"
+  },
+  "dependencies": {
+    "playwright-core": "1.64.1"
+  }
+}

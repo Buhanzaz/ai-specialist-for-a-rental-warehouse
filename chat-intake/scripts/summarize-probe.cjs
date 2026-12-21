@@ -1,0 +1,11 @@
+﻿const fs = require('fs');
+const path = process.argv[2];
+const raw = fs.readFileSync(path, 'utf8');
+const json = JSON.parse(raw.slice(raw.indexOf('\n') + 1));
+console.log('roleNodes', json.roleNodes.length, 'dataIdNodes', json.dataIdNodes.length);
+console.log('--- dataIdNodes (first 35)');
+for (const n of json.dataIdNodes.slice(0, 35)) console.log(JSON.stringify(n));
+console.log('--- roleNodes recent items (first 10)');
+for (const n of json.roleNodes.filter(n => /recent-item|list-base|chat-title|message/.test(n.cls || '')).slice(0, 25)) console.log(JSON.stringify(n));
+console.log('--- interesting class names');
+console.log(json.interestingClasses.map(x => x[0] + ':' + x[1]).join(' | '));

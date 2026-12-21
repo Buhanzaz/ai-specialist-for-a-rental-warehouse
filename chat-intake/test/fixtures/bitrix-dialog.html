@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Синтетический DOM Битрикс24</title>
+  <style>
+    .bx-im-message-text-content__container,
+    .bx-im-message-quote__text,
+    .bx-im-message-quote__name-text { white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <aside data-testid="im-messenger">
+    <div class="bx-im-list-recent-item__wrap --pinned"
+         data-id="101" data-testid="im-recent-item-101">
+      <div class="bx-im-list-recent-item__content_container">
+        <div class="bx-im-list-recent-item__content_header">
+          <span class="bx-im-chat-title__text">Менеджер Аренды</span>
+          <span class="bx-im-chat-title__muted-icon"></span>
+        </div>
+        <div class="bx-im-list-recent-item__content_bottom">
+          <span class="bx-im-list-recent-item__message_text">Последнее сообщение</span>
+        </div>
+        <div class="bx-im-list-recent-item__counters_wrap">
+          <div class="bx-im-list-recent-item__counters_container">
+            <span class="bx-im-list-recent-item__counter_number">2</span>
+          </div>
+        </div>
+        <span class="bx-im-list-recent-item__self_author-icon"></span>
+        <span class="bx-im-list-recent-item__pinned-icon"></span>
+        <span data-testid="recent-item-date">10:42</span>
+        <span data-testid="recent-item-subtitle"></span>
+      </div>
+    </div>
+    <div class="bx-im-list-recent-item__wrap --selected"
+         data-id="67302" data-testid="im-recent-item-67302">
+      <div class="bx-im-list-recent-item__content_container">
+        <span class="bx-im-chat-title__text">Заметки</span>
+        <div class="bx-im-list-recent-item__counters_container">
+          <span class="bx-im-list-recent-item__counter_number"></span>
+        </div>
+      </div>
+    </div>
+    <div class="bx-im-list-recent-item__wrap"
+         data-id="chat5" data-testid="im-recent-item-chat5">
+      <span class="bx-im-chat-title__text">Рабочая группа</span>
+    </div>
+    <div class="bx-im-list-recent-item__wrap"
+         data-id="12" data-testid="im-recent-item-12">
+      <span class="bx-im-chat-title__icon --bot"></span>
+      <span class="bx-im-chat-title__text --bot">Битрикс24 Гид</span>
+      <span class="bx-im-list-recent-item__counter_number">4</span>
+    </div>
+  </aside>
+
+  <main data-testid="im-content-chat-container" class="bx-im-content-chat__container">
+    <header data-testid="im-chat-header" class="bx-im-chat-header__container">
+      <div class="bx-im-chat-header__title">Менеджер Аренды</div>
+      <a data-testid="im-chat-header-profile-link" href="/company/personal/user/101/">Профиль</a>
+    </header>
+    <div class="bx-im-message-list__container">
+      <div class="bx-im-message-list-date-group__container" data-testid="im-message-list-date-group">
+        <div class="bx-im-message-list-date-group-title__text">Вчера</div>
+        <div class="bx-im-message-list-author-group__container --system --no-menu">
+          <div class="bx-im-message-base__wrap bx-im-message-base__scope --system"
+               data-id="800" data-testid="im-message-base-root">
+            <div class="bx-im-message-base__body">
+              <div class="bx-im-message-base__content-main">
+                <div class="bx-im-message-text-content__container">Системное сообщение</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bx-im-message-list-author-group__container --opponent">
+          <div class="bx-im-message-base__wrap bx-im-message-base__scope --opponent"
+               data-id="801" data-testid="im-message-base-root">
+            <div class="bx-im-message-base__body">
+              <div class="bx-im-message-base__content-main">
+                <div class="bx-im-message-text-content__container">Нужна бытовка БК-2
+количество 2 шт.</div>
+                <div class="bx-im-message-quote__wrap">
+                  <div class="bx-im-message-quote">
+                    <span class="bx-im-message-quote__name-text">Вы</span>
+                    <div class="bx-im-message-quote__text">Какая отделка?</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="bx-im-message-status__container">
+              <span class="bx-im-message-status__date">09:15</span>
+            </div>
+          </div>
+        </div>
+        <div class="bx-im-message-list-author-group__container --self">
+          <div class="bx-im-message-base__wrap bx-im-message-base__scope --self"
+               data-id="802" data-testid="im-message-base-root">
+            <div class="bx-im-message-base__body">
+              <div class="bx-im-message-base__content-main">
+                <div class="bx-im-message-text-content__container">Уточняю детали</div>
+              </div>
+            </div>
+            <div class="bx-im-message-status__container">
+              <span class="bx-im-message-status__date">09:20</span>
+            </div>
+          </div>
+          <div class="bx-im-message-base__wrap bx-im-message-base__scope --opponent"
+               data-id="803" data-testid="im-message-base-root">
+            <div class="bx-im-message-base__body">
+              <div class="bx-im-message-base__content-main">
+                <div class="bx-im-message-image__container bx-im-message-media-content__container"></div>
+              </div>
+            </div>
+            <div class="bx-im-message-status__container">
+              <span class="bx-im-message-status__date">09:21</span>
+            </div>
+          </div>
+          <div class="bx-im-message-base__wrap bx-im-message-base__scope --opponent"
+               data-id="804" data-testid="im-message-base-root">
+            <div class="bx-im-message-base__body">
+              <div class="bx-im-message-base__content-main">
+                <div class="bx-im-message-deleted__container bx-im-message-deleted__scope">
+                  <div class="bx-im-message-deleted__content-container">
+                    <span class="bx-im-message-deleted__icon"></span>
+                    <span class="bx-im-message-deleted__text">Сообщение удалено</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="bx-im-message-status__container">
+              <span class="bx-im-message-status__date">09:22</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div data-testid="im-textarea-panel" class="bx-im-content-chat__composer_container">
+      <div data-testid="im-textarea-area">
+        <textarea data-testid="im-textarea-input"
+                  class="bx-im-textarea__element"
+                  maxlength="20000"
+                  rows="1"></textarea>
+        <button type="button"
+                data-testid="im-textarea-send-btn"
+                class="bx-im-elements-send-button --disabled"
+                disabled>Отправить</button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const textarea = document.querySelector('[data-testid="im-textarea-input"]');
+    const button = document.querySelector('[data-testid="im-textarea-send-btn"]');
+    const list = document.querySelector('.bx-im-message-list__container');
+    let nextId = 900;
+
+    textarea.addEventListener('input', () => {
+      const empty = textarea.value.trim().length === 0;
+      button.disabled = empty;
+      button.classList.toggle('--disabled', empty);
+    });
+
+    button.addEventListener('click', () => {
+      if (button.disabled || textarea.value.trim().length === 0) return;
+      if (!window.__NO_APPEND__) {
+        const sentText = textarea.value;
+        const appendSent = () => {
+          const wrap = document.createElement('div');
+          wrap.className = 'bx-im-message-base__wrap bx-im-message-base__scope --self';
+          wrap.dataset.id = String(nextId++);
+          wrap.dataset.testid = 'im-message-base-root';
+          wrap.innerHTML =
+            '<div class="bx-im-message-base__body"><div class="bx-im-message-base__content-main">' +
+            '<div class="bx-im-message-text-content__container"></div></div></div>' +
+            '<div class="bx-im-message-status__container"><span class="bx-im-message-status__date">10:45</span></div>';
+          wrap.querySelector('.bx-im-message-text-content__container').textContent = sentText;
+          list.querySelector('.bx-im-message-list-date-group__container').appendChild(wrap);
+        };
+        const appendDelayMs = Number(window.__APPEND_DELAY_MS__) || 0;
+        if (appendDelayMs > 0) setTimeout(appendSent, appendDelayMs);
+        else appendSent();
+      }
+      window.__lastSentText = textarea.value;
+      textarea.value = '';
+      textarea.dispatchEvent(new Event('input', { bubbles: true }));
+    });
+  </script>
+</body>
+</html>
